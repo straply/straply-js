@@ -1,0 +1,24 @@
+{
+  "name": "straply",
+  "version": "0.1.0",
+  "description": "TypeScript/JavaScript client for the Straply API: daily-fresh data on 140M+ U.S. homes (listings, sales, rents, estimates, market stats, change feed).",
+  "license": "MIT",
+  "author": "Straply <hello@straply.com>",
+  "homepage": "https://straply.com/docs/getting-started/",
+  "repository": { "type": "git", "url": "git+https://github.com/straply/straply-js.git" },
+  "bugs": { "email": "hello@straply.com" },
+  "keywords": ["real estate", "property data", "housing", "listings", "mls", "api", "sdk", "zip code", "home values", "rent"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/unit.test.js test/live.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": { "typescript": "^5.6.0", "@types/node": "^20.0.0" }
+}
