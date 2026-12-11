@@ -1,6 +1,6 @@
 /** Client for the Straply real estate data API (140M+ U.S. homes, refreshed daily). https://straply.com/docs */
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 const DEFAULT_BASE_URL = "https://api.straply.com";
 
 type Params = Record<string, string | number | boolean | undefined | null>;

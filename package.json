@@ -1,24 +1,62 @@
 {
   "name": "straply",
-  "version": "0.1.0",
-  "description": "TypeScript/JavaScript client for the Straply API: daily-fresh data on 140M+ U.S. homes (listings, sales, rents, estimates, market stats, change feed).",
+  "version": "0.1.1",
+  "description": "TypeScript/JavaScript client for the Straply U.S. real estate data API: look up any of 140M+ homes by address; search for-sale, pending, sold and rental listings by ZIP, city or radius; get price and tax history, value and rent estimates, MLS numbers, ZIP market stats and a daily feed of new listings, price cuts and sales. All 50 states + DC, refreshed daily.",
   "license": "MIT",
   "author": "Straply <hello@straply.com>",
   "homepage": "https://straply.com/docs/getting-started/",
-  "repository": { "type": "git", "url": "git+https://github.com/straply/straply-js.git" },
-  "bugs": { "email": "hello@straply.com" },
-  "keywords": ["real estate", "property data", "housing", "listings", "mls", "api", "sdk", "zip code", "home values", "rent"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/straply/straply-js.git"
+  },
+  "bugs": {
+    "email": "hello@straply.com"
+  },
+  "keywords": [
+    "real estate",
+    "real estate api",
+    "property data",
+    "property api",
+    "housing data",
+    "home value",
+    "avm",
+    "rent estimate",
+    "comparable sales",
+    "comps",
+    "mls listings",
+    "homes for sale",
+    "price history",
+    "property records",
+    "housing market",
+    "zip code",
+    "sdk",
+    "typescript"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
-  "files": ["dist", "README.md", "LICENSE"],
-  "engines": { "node": ">=18" },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "sideEffects": false,
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "npm run build && node --test test/unit.test.js test/live.test.js",
     "prepublishOnly": "npm run build"
   },
-  "devDependencies": { "typescript": "^5.6.0", "@types/node": "^20.0.0" }
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^20.0.0"
+  }
 }
